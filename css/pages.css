@@ -573,3 +573,20 @@ body.contact-body .contact-page {
 #banner.hero-banner .hero-image {
 	object-position: center 48%;
 }
+
+/* phones: shrink the notice so it does not cover the whole screen */
+@media (max-width: 767.98px) {
+	.pi-gate {
+		padding: 0;
+		align-items: center;
+		justify-content: center;
+	}
+	.pi-gate__panel {
+		width: 920px;
+		max-width: none;
+		max-height: none;
+		overflow: visible;
+		transform: scale(0.72);
+		transform-origin: center center;
+	}
+}
