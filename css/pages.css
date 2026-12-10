@@ -1,0 +1,575 @@
+/********************************
+ * Team & Approach pages + main navigation
+ * Added for the Team and Approach pages. Uses the Trends site's own
+ * colours (#005b94 / #016099 / #303c42 / #495264), Montserrat font,
+ * and existing section/title/round-list styles.
+ ********************************/
+
+/* ---------- Header navigation (Home / Approach / Team) ---------- */
+#header .navbar {
+	align-items: center;
+}
+#header .navbar-nav .nav-link {
+	font-size: 15px;
+	letter-spacing: 0.5px;
+	padding: 0 14px !important;
+}
+#header .navbar-nav .nav-link.active {
+	border-bottom: solid 2px #005b94;
+	font-weight: 600;
+}
+@media (max-width: 991.98px) {
+	#header .navbar-toggler {
+		border: 1px solid rgba(0, 91, 148, 0.4);
+		border-radius: 4px;
+		padding: 6px 10px;
+		align-self: center;
+	}
+	#header .navbar-toggler-icon {
+		background-color: transparent !important;
+		background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0, 91, 148, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+	}
+	#header .navbar-collapse {
+		padding-top: 10px;
+	}
+	#header .navbar-nav {
+		width: 100%;
+		text-align: center;
+	}
+	#header .navbar-nav .nav-link {
+		font-size: 16px;
+		line-height: 44px !important;
+	}
+	#header .navbar-nav .nav-link.active {
+		border-bottom: none;
+	}
+}
+
+/* ---------- Shared inner-page styles ---------- */
+.inner-page section {
+	padding: 50px 0;
+}
+.inner-page .title {
+	margin-bottom: 2.6em;
+}
+.inner-page .text-justify {
+	text-align: justify;
+}
+.subsection-title {
+	font-size: 22px;
+	line-height: 30px;
+	color: #016099;
+	font-weight: 700;
+	margin-bottom: 20px;
+}
+.soft-bg {
+	background-color: #f6f9fb;
+}
+
+/* ---------- Team page ---------- */
+.team-page .member {
+	margin-bottom: 40px;
+}
+.team-page .member-head {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 28px;
+}
+.team-page .member-photo {
+	flex: 0 0 auto;
+	width: 200px;
+	height: 200px;
+	padding: 5px;
+	border: solid 1px #eee;
+	border-radius: 50%;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+	overflow: hidden;
+	background: #fff;
+}
+.team-page .member-photo img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 50%;
+}
+.team-page .member-name {
+	margin-left: 24px;
+	text-align: left;
+}
+.team-page .member-name h3 {
+	font-size: 22px;
+	line-height: 30px;
+	font-style: italic;
+	color: #171f2e;
+	margin-bottom: 4px;
+}
+.team-page .member-name .role {
+	font-size: 15px;
+	line-height: 22px;
+	font-style: italic;
+	color: #303c42;
+	text-transform: uppercase;
+	letter-spacing: 1.5px;
+}
+.team-page .member-bio p {
+	color: #495264;
+	margin-bottom: 18px;
+}
+.team-page .member-bio p:last-child {
+	margin-bottom: 0;
+}
+@media (max-width: 575.98px) {
+	.team-page .member-head {
+		flex-direction: column;
+	}
+	.team-page .member-photo {
+		width: 180px;
+		height: 180px;
+	}
+	.team-page .member-name {
+		margin: 18px 0 0 0;
+		text-align: center;
+	}
+	.team-page .member-bio {
+		text-align: left;
+	}
+}
+
+/* ---------- Approach page ---------- */
+.approach-page .content-col {
+	padding-left: 15px;
+	padding-right: 15px;
+}
+.approach-page p {
+	color: #495264;
+}
+.approach-page .principle {
+	margin-bottom: 8px;
+}
+.approach-page .principle strong {
+	color: #016099;
+}
+
+/* Hedge fund strategy circles (slide 7) */
+.strategy-circles {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	list-style: none;
+	padding: 0;
+	margin: 10px 0 30px 0;
+}
+.strategy-circles li {
+	flex: 0 0 auto;
+	width: 106px;
+	height: 106px;
+	margin: 6px 2px;
+	border-radius: 50%;
+	border: 5px solid #00a3e0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	font-size: 15px;
+	line-height: 20px;
+	color: #303c42;
+	background: #fff;
+	padding: 6px;
+}
+.strategy-circles li:nth-child(odd) {
+	border-color: #1fb58c;
+}
+@media (min-width: 992px) {
+	.strategy-wide {
+		flex: 0 0 100%;
+		max-width: 1140px;
+	}
+	.strategy-circles {
+		flex-wrap: nowrap;
+	}
+}
+@media (max-width: 575.98px) {
+	.strategy-circles li {
+		width: 96px;
+		height: 96px;
+		font-size: 13px;
+		line-height: 17px;
+		border-width: 4px;
+	}
+}
+
+
+
+/* narrow screens: avoid large word gaps from full justification */
+@media (max-width: 767.98px) {
+	.inner-page .text-justify {
+		text-align: left !important;
+	}
+}
+
+/* ---------- Front-page hero: calm ocean waves video (replaces the camera slider) ---------- */
+#banner.hero-banner {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+	background-color: #1f5f6b;
+	/* 16:9 to show the full Hong Kong skyline image without cropping the towers */
+	aspect-ratio: 16 / 9;
+	min-height: 0;
+}
+#banner.hero-banner .hero-video {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center center;
+	display: block;
+}
+@media (max-width: 991px) {
+	#banner.hero-banner {
+		min-height: 0;
+	}
+}
+@media (max-width: 767.98px) {
+	/* taller band on phones so the water is clearly visible */
+	#banner.hero-banner {
+		aspect-ratio: 3 / 2;
+	}
+}
+
+/* ---------- PI / investor eligibility notice (entry gate, modelled on Greywing) ---------- */
+html.pi-locked,
+html.pi-locked body {
+	overflow: hidden !important;
+	height: 100%;
+}
+.pi-gate {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 10000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px 16px;
+	background: rgba(6, 30, 48, 0.45);
+	-webkit-backdrop-filter: blur(16px) saturate(0.9);
+	backdrop-filter: blur(16px) saturate(0.9);
+	transition: opacity 0.45s ease;
+	font-family: 'Montserrat', sans-serif;
+}
+.pi-gate[hidden] {
+	display: none !important;
+}
+.pi-gate.pi-closing {
+	opacity: 0;
+}
+.pi-gate__panel {
+	background: #fff;
+	color: #303c42;
+	width: 920px;
+	max-width: 100%;
+	max-height: 100%;
+	overflow: auto;
+	padding: 44px 56px 48px;
+	border-top: 6px solid #005b94;
+	box-shadow: 0 30px 90px rgba(0, 0, 0, 0.35);
+	-webkit-overflow-scrolling: touch;
+}
+.pi-gate__panel:focus {
+	outline: none;
+}
+.pi-gate__logo {
+	text-align: left;
+	margin-bottom: 8px;
+}
+.pi-gate__logo img {
+	width: 260px;
+	max-width: 70%;
+	height: auto;
+}
+.pi-gate__title {
+	color: #005b94;
+	font-size: 34px;
+	font-weight: 700;
+	line-height: 1.15;
+	margin: 22px 0 20px;
+	text-align: left;
+}
+.pi-gate__panel p,
+.pi-gate__panel li {
+	font-size: 15px;
+	line-height: 1.65;
+	color: #303c42;
+}
+.pi-gate__panel p {
+	margin-bottom: 14px;
+}
+.pi-gate__list {
+	padding-left: 1.4em;
+	margin: 0 0 16px;
+}
+.pi-gate__list li {
+	margin-bottom: 8px;
+}
+.pi-gate__panel a {
+	color: #005b94;
+	text-decoration: underline;
+}
+.pi-gate__panel a:hover {
+	color: #016099;
+}
+.pi-gate__cookies {
+	font-size: 14px !important;
+	color: #495264 !important;
+}
+.pi-gate__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin-top: 28px;
+}
+.pi-btn {
+	flex: 1 1 240px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 52px;
+	padding: 12px 24px;
+	border: 2px solid #005b94;
+	font-family: 'Montserrat', sans-serif;
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: 0.3px;
+	cursor: pointer;
+	transition: background 0.2s, color 0.2s;
+}
+.pi-btn--solid {
+	background: #005b94;
+	color: #fff;
+}
+.pi-btn--solid:hover,
+.pi-btn--solid:focus {
+	background: #016099;
+	border-color: #016099;
+	color: #fff;
+}
+.pi-btn--ghost {
+	background: #fff;
+	color: #005b94;
+}
+.pi-btn--ghost:hover,
+.pi-btn--ghost:focus {
+	background: #005b94;
+	color: #fff;
+}
+.pi-gate__view {
+	display: none;
+}
+.pi-gate__view.on {
+	display: block;
+}
+@media (max-width: 767.98px) {
+	.pi-gate {
+		padding: 12px 10px;
+		align-items: flex-start;
+	}
+	.pi-gate__panel {
+		padding: 26px 22px 30px;
+	}
+	.pi-gate__logo img {
+		width: 200px;
+	}
+	.pi-gate__title {
+		font-size: 26px;
+		margin: 16px 0 14px;
+	}
+	.pi-gate__panel p,
+	.pi-gate__panel li {
+		font-size: 14px;
+		line-height: 1.6;
+	}
+	.pi-gate__actions {
+		margin-top: 20px;
+	}
+	.pi-btn {
+		flex-basis: 100%;
+		min-height: 48px;
+		font-size: 15px;
+	}
+}
+/* phones: compact the notice so both buttons are visible without scrolling */
+@media (max-width: 767.98px) {
+	.pi-gate {
+		padding: 6px;
+	}
+	.pi-gate__panel {
+		padding: 14px 16px 16px;
+	}
+	.pi-gate__logo img {
+		width: 150px;
+	}
+	.pi-gate__title {
+		font-size: 22px;
+		margin: 8px 0 8px;
+	}
+	.pi-gate__panel p,
+	.pi-gate__panel li {
+		font-size: 12.5px;
+		line-height: 1.45;
+	}
+	.pi-gate__panel p {
+		margin-bottom: 7px;
+	}
+	.pi-gate__list li {
+		margin-bottom: 4px;
+	}
+	.pi-gate__actions {
+		margin-top: 10px;
+		gap: 8px;
+	}
+	.pi-btn {
+		min-height: 42px;
+		padding: 7px 14px;
+		font-size: 14px;
+	}
+}
+
+/* ---------- Footer: copyright, legal links, short disclaimer ---------- */
+.footer-links .footer-legal-links a {
+	color: #fff;
+	text-decoration: none;
+	white-space: nowrap;
+}
+@media (max-width: 767.98px) {
+	.footer-links .footer-copy,
+	.footer-links .footer-legal-links {
+		text-align: center !important;
+	}
+	.footer-links .footer-legal-links a {
+		display: block;
+		white-space: normal;
+	}
+	.footer-links .footer-legal-links .sep {
+		display: none;
+	}
+	.footer-links .footer-legal-links {
+		margin-top: 8px;
+	}
+}
+.footer-links .footer-legal-links a:hover {
+	text-decoration: underline;
+}
+.footer-links .footer-legal-links .sep {
+	margin: 0 10px;
+	color: rgba(255, 255, 255, 0.7);
+}
+.footer-links .footer-disclaimer {
+	margin-top: 14px;
+}
+.footer-links .footer-disclaimer p {
+	font-size: 12px !important;
+	line-height: 1.6;
+	color: rgba(255, 255, 255, 0.85);
+	margin: 0;
+}
+.footer-links .footer-disclaimer a {
+	color: #fff;
+	text-decoration: underline;
+}
+.footer-links-block .footer-links {
+	padding-bottom: 26px;
+}
+
+/* ---------- Legal pages (Important Disclosures & Terms of Use, Privacy Notice) ---------- */
+.legal-page .content-col {
+	color: #303c42;
+}
+.legal-page h3.legal-heading {
+	font-size: 19px;
+	font-weight: 700;
+	color: #016099;
+	margin: 34px 0 12px;
+	text-align: left;
+}
+.legal-page p,
+.legal-page li {
+	font-size: 15px;
+	line-height: 1.7;
+}
+.legal-page p {
+	margin-bottom: 12px;
+}
+.legal-page ul {
+	padding-left: 1.3em;
+	margin-bottom: 14px;
+}
+.legal-page li {
+	margin-bottom: 6px;
+}
+.legal-page a {
+	color: #005b94;
+	text-decoration: underline;
+}
+.legal-page .legal-updated {
+	text-align: center;
+	color: #6c757d;
+	font-size: 13px;
+	margin-top: -10px;
+}
+.legal-page .legal-note {
+	background: #f6f9fb;
+	border-left: 4px solid #005b94;
+	padding: 14px 18px;
+	margin-top: 30px;
+}
+
+/* ---------- Contact page ---------- */
+.contact-page {
+	padding-bottom: 120px !important;
+	min-height: 420px;
+}
+.contact-page .contact-intro {
+	font-size: 18px;
+	line-height: 32px;
+	color: #303c42;
+	margin: 0;
+}
+.contact-page .contact-intro a {
+	color: inherit;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.contact-page .contact-intro a:hover {
+	color: #005b94;
+}
+@media (max-width: 575.98px) {
+	.contact-page {
+		min-height: 320px;
+		padding-bottom: 80px !important;
+	}
+	.contact-page .contact-intro {
+		font-size: 16px;
+		line-height: 28px;
+	}
+}
+/* Contact page: keep the footer at the bottom of the screen on short pages */
+body.contact-body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+body.contact-body .contact-page {
+	flex: 1 0 auto;
+}
+
+/* Hong Kong skyline hero image: keep skyline and reflection in frame */
+#banner.hero-banner .hero-image {
+	object-position: center 48%;
+}
