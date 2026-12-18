@@ -215,8 +215,10 @@
 	width: 100%;
 	overflow: hidden;
 	background-color: #1f5f6b;
-	/* 16:9 to show the full Hong Kong skyline image without cropping the towers */
-	aspect-ratio: 16 / 9;
+	/* shorter banner so the skyline does not fill the screen */
+	aspect-ratio: auto;
+	height: 440px;
+	max-height: 52vh;
 	min-height: 0;
 }
 #banner.hero-banner .hero-video {
@@ -235,9 +237,11 @@
 	}
 }
 @media (max-width: 767.98px) {
-	/* taller band on phones so the water is clearly visible */
+	/* shorter band on phones */
 	#banner.hero-banner {
-		aspect-ratio: 3 / 2;
+		aspect-ratio: auto;
+		height: 210px;
+		max-height: none;
 	}
 }
 
